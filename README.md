@@ -11,7 +11,7 @@ leaves the reader's browser.
 
 | page | content | basis |
 |---|---|---|
-| What CBAM asks | the explainer C1–C5 | 54 quotes from the official texts, retrieved 2026-11-02 |
+| What CBAM asks | the explainer C1–C5 | 67 quotes from the official texts, retrieved 2026-11-02 |
 | Worked example | one pilot line, step by step | Commission defaults, the Commission's Q1 2026 price, arithmetic |
 | CN 7307 pilot (fictional) | 10 invented lines, 4 invented importers | the same; the calculation reproduces the Commission's Guidance No. 4 and No. 5f examples |
 | Your ledger | your own CSV ledger, computed in your browser and sent nowhere: per line, the 50-tonne threshold per importer, totals, 2026–2034, suppliers, a results CSV | the same tables, bundled; the calculation is a port of the Python calculator, tested field by field against it (P9) |
@@ -44,7 +44,7 @@ licensed for non-commercial use only), no model output of any kind, no real comp
 
 ## Corrections
 
-2026-11-11: Seventeen quotes were added to the Sources page, each dated 2026-11-11: what a declaration on actual values needs (verification, the operator's monitoring plan and emissions report, the reporting period) and how the free allocation adjustment is computed on actual values (Implementing Regulation (EU) 2025/2620, Articles 2 and 3 and Annex point 3). The calculator now also shows, per line and in total, the part of the certificates that the mark-up on the default adds. No published figure changes. Report an error by opening an issue; it is
+2026-11-21: Thirteen quotes were added to the Sources page, each dated 2026-11-21: Equations 2 to 6 of Implementing Regulation (EU) 2025/2620 (images in the official text, transcribed in their citations), the rules for selecting a benchmark (Annex points 5.1, 5.2.2 and 5.3), the benchmarks for urea (CN 3102 10 19) and anhydrous ammonia (CN 2814 10 00), the reporting period of a precursor (Implementing Regulation (EU) 2025/2547 Article 13) and the Egyptian table of default values to CN 3102 10 19. The calculator now also shows, where a ledger line carries an actual value and one precursor's mass and source, the certificates on actual values and the break-even actual emissions, as a scenario. No published figure changes. Report an error by opening an issue; it is
 checked against the cited official text, and if the text wins the item is corrected and logged on the Sources page.
 
-Built from the private repository's commit `5c8523a`; this repository carries no history from it.
+Built from the private repository's commit `6c43232`; this repository carries no history from it.
