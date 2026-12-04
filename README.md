@@ -11,10 +11,10 @@ leaves the reader's browser.
 
 | page | content | basis |
 |---|---|---|
-| What CBAM asks | the explainer C1–C5 | 67 quotes from the official texts, retrieved 2026-11-02 |
+| What CBAM asks | the explainer C1–C5 | 68 quotes from the official texts, retrieved 2026-11-02 |
 | Worked example | one pilot line, step by step | Commission defaults, the Commission's Q1 2026 price, arithmetic |
 | CN 7307 pilot (fictional) | 10 invented lines, 4 invented importers | the same; the calculation reproduces the Commission's Guidance No. 4 and No. 5f examples |
-| Your ledger | your own CSV ledger, computed in your browser and sent nowhere: per line, the 50-tonne threshold per importer, totals, 2026–2034, suppliers, a results CSV | the same tables, bundled; the calculation is a port of the Python calculator, tested field by field against it (P9) |
+| Your ledger | your own CSV ledger, computed in your browser and sent nowhere: first the figure per tonne per supplier and good, labelled verified actual, unverified actual or default, with the evidence entered behind it; then the break-even per line, totals, per line, the 50-tonne threshold per importer, 2026–2034, suppliers, a results CSV | the same tables, bundled; the calculation is a port of the Python calculator, tested field by field against it (P9) |
 | 2026 to 2034 | the fictional pilot re-dated year by year: cost per tonne, the two rules that drive it, why 2031–2033 are open | the same |
 | Sources and corrections | every quote with its official URL, retrieval date and document sha256; the correction log | `cbam_ground_truth_2026-11-02.json` |
 
@@ -44,7 +44,7 @@ licensed for non-commercial use only), no model output of any kind, no real comp
 
 ## Corrections
 
-2026-11-21: Thirteen quotes were added to the Sources page, each dated 2026-11-21: Equations 2 to 6 of Implementing Regulation (EU) 2025/2620 (images in the official text, transcribed in their citations), the rules for selecting a benchmark (Annex points 5.1, 5.2.2 and 5.3), the benchmarks for urea (CN 3102 10 19) and anhydrous ammonia (CN 2814 10 00), the reporting period of a precursor (Implementing Regulation (EU) 2025/2547 Article 13) and the Egyptian table of default values to CN 3102 10 19. The calculator now also shows, where a ledger line carries an actual value and one precursor's mass and source, the certificates on actual values and the break-even actual emissions, as a scenario. No published figure changes. Report an error by opening an issue; it is
+2026-11-29: The calculator's results now lead with one figure per supplier and good: the embedded emissions per tonne, labelled by their basis (verified actual, unverified actual or default), and the certificates and euro per tonne they imply. Under it comes the evidence entered for each figure, the verifier's report first and then the installation data, with which parameters are actual and which are default; where a line has only default values, the page says so. The break-even per line follows under its own heading. The ledger template gains two optional columns, verifier_report (yes or no) and verifier_report_ref (a free-text reference), which enter no figure. The change follows readers' feedback on what a lender or an auditor reads first. No calculation and no published figure changes. Report an error by opening an issue; it is
 checked against the cited official text, and if the text wins the item is corrected and logged on the Sources page.
 
-Built from the private repository's commit `6c43232`; this repository carries no history from it.
+Built from the private repository's commit `e559053`; this repository carries no history from it.
